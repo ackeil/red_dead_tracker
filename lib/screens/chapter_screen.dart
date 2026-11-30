@@ -5,6 +5,7 @@ import '../models.dart';
 import '../widgets/app_menu.dart';
 import '../widgets/common.dart';
 import '../widgets/task_card.dart';
+import 'animals_screen.dart';
 
 /// Abre o capítulo da tarefa, na parte certa, rolando até ela.
 void openTaskInGuide(BuildContext context, Task task) {
@@ -47,9 +48,20 @@ class ChapterScreen extends StatelessWidget {
       ],
     );
 
+    final actions = [
+      IconButton(
+        tooltip: 'Animais da região',
+        icon: const Icon(Icons.pets),
+        onPressed: () => Navigator.of(context).push(
+          MaterialPageRoute<void>(builder: (_) => AnimalsScreen(chapter: chapter)),
+        ),
+      ),
+      const AppMenu(),
+    ];
+
     if (chapter.sections.length == 1) {
       return Scaffold(
-        appBar: AppBar(title: title, actions: const [AppMenu()]),
+        appBar: AppBar(title: title, actions: actions),
         body: SectionView(section: chapter.sections.first, focusTaskId: focusTaskId),
       );
     }
@@ -60,7 +72,7 @@ class ChapterScreen extends StatelessWidget {
       child: Scaffold(
         appBar: AppBar(
           title: title,
-          actions: const [AppMenu()],
+          actions: actions,
           bottom: TabBar(
             isScrollable: true,
             tabAlignment: TabAlignment.start,

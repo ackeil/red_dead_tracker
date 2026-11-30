@@ -1,11 +1,11 @@
-# Gera o APK automaticamente no GitHub (Actions → Build APK → Run workflow).
-# O APK fica disponível em "Artifacts" no final da execução.
+# Gera o APK automaticamente no GitHub a cada push (ou em Actions → Build APK → Run workflow).
+# Em qualquer branch o APK fica em "Artifacts"; no main ele também é publicado em Releases.
 name: Build APK
 
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: ['**']
 
 permissions:
   contents: write
@@ -47,6 +47,7 @@ jobs:
 
       # Publica o APK em "Releases" (fácil de baixar direto pelo celular)
       - uses: softprops/action-gh-release@v2
+        if: github.ref == 'refs/heads/main'
         with:
           tag_name: build-${{ github.run_number }}
           name: RDR2 Checklist (build ${{ github.run_number }})

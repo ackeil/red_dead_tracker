@@ -1,0 +1,1210 @@
+{
+ "source": "https://www.ign.com/wikis/red-dead-redemption-2/Animals",
+ "chapters": {
+  "ch1": {
+   "camp": "Colter (Grizzlies West, Ambarino)",
+   "regions": [
+    "Grizzlies West"
+   ]
+  },
+  "ch2": {
+   "camp": "Horseshoe Overlook (The Heartlands, New Hanover)",
+   "regions": [
+    "The Heartlands",
+    "Cumberland Forest",
+    "Grizzlies East",
+    "Grizzlies West",
+    "Big Valley"
+   ]
+  },
+  "ch3": {
+   "camp": "Clemens Point (Scarlett Meadows, Lemoyne)",
+   "regions": [
+    "Scarlett Meadows"
+   ]
+  },
+  "ch4": {
+   "camp": "Shady Belle (Bayou Nwa, Lemoyne)",
+   "regions": [
+    "Bayou Nwa",
+    "Bluewater Marsh"
+   ]
+  },
+  "ch5": {
+   "camp": "Guarma",
+   "regions": []
+  },
+  "ch6": {
+   "camp": "Beaver Hollow (Roanoke Ridge, New Hanover)",
+   "regions": [
+    "Roanoke Ridge"
+   ]
+  },
+  "ep": {
+   "camp": "Pronghorn Ranch (Big Valley) e Beecher's Hope (Great Plains), West Elizabeth",
+   "regions": [
+    "Big Valley",
+    "Tall Trees",
+    "Great Plains",
+    "New Austin"
+   ]
+  }
+ },
+ "species": [
+  {
+   "id": "american_alligator",
+   "title": "Alligator",
+   "animals": [
+    "American Alligator",
+    "American Alligator (Small)"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/American_Alligator",
+   "where": "Pântanos de Bayou Nwa e sul de Bluewater Marsh.",
+   "regions": [
+    "Bayou Nwa",
+    "Bluewater Marsh"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch4"
+   ]
+  },
+  {
+   "id": "american_black_bear",
+   "title": "Black Bear",
+   "animals": [
+    "American Black Bear"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/American_Black_Bear",
+   "where": "Matas remotas de Roanoke, Big Valley e Tall Trees.",
+   "regions": [
+    "Roanoke Ridge",
+    "Big Valley",
+    "Tall Trees"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2",
+    "ch6",
+    "ep"
+   ]
+  },
+  {
+   "id": "grizzly_bear",
+   "title": "Grizzly Bear",
+   "animals": [
+    "Grizzly Bear"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Grizzly_Bear",
+   "where": "Grizzlies East (matas a noroeste de Wallace Station).",
+   "regions": [
+    "Grizzlies East"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2"
+   ]
+  },
+  {
+   "id": "blue_jay",
+   "title": "Blue Jay",
+   "animals": [
+    "Blue Jay"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Blue_Jay",
+   "where": "Rio Dakota, perto de Horseshoe Overlook e Painted Sky.",
+   "regions": [
+    "The Heartlands",
+    "Big Valley"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2",
+    "ep"
+   ]
+  },
+  {
+   "id": "armadillo_location_and_perfect_pelt_hunting_guide",
+   "title": "Armadillo",
+   "animals": [
+    "Nine-banded Armadillo"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Armadillo_Location_and_Perfect_Pelt_Hunting_Guide",
+   "where": "Gaptooth Ridge, Cholla Springs e Rio Bravo.",
+   "regions": [
+    "New Austin"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ep"
+   ]
+  },
+  {
+   "id": "american_badger",
+   "title": "Badger",
+   "animals": [
+    "American Badger"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/American_Badger",
+   "where": "Margens do Upper Montana River, a sudoeste de Strawberry.",
+   "regions": [
+    "Big Valley"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2",
+    "ep"
+   ]
+  },
+  {
+   "id": "north_american_beaver",
+   "title": "Beaver",
+   "animals": [
+    "North American Beaver"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/North_American_Beaver",
+   "where": "Rio Kamassa, em Roanoke.",
+   "regions": [
+    "Roanoke Ridge"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch6"
+   ]
+  },
+  {
+   "id": "wild_boar",
+   "title": "Boar",
+   "animals": [
+    "Wild Boar"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Wild_Boar",
+   "where": "New Hanover, Lemoyne e West Elizabeth; comum na lama de Bluewater Marsh.",
+   "regions": [
+    "The Heartlands",
+    "Cumberland Forest",
+    "Roanoke Ridge",
+    "Scarlett Meadows",
+    "Bayou Nwa",
+    "Bluewater Marsh",
+    "Big Valley",
+    "Tall Trees",
+    "Great Plains"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2",
+    "ch3",
+    "ch4",
+    "ch6",
+    "ep"
+   ]
+  },
+  {
+   "id": "whitetail_deer",
+   "title": "Deer",
+   "animals": [
+    "Whitetail Deer"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Whitetail_Deer",
+   "where": "Florestas de New Hanover, Lemoyne e West Elizabeth; fácil em Scarlett Meadows (Dewberry Creek).",
+   "regions": [
+    "The Heartlands",
+    "Cumberland Forest",
+    "Roanoke Ridge",
+    "Scarlett Meadows",
+    "Bayou Nwa",
+    "Bluewater Marsh",
+    "Big Valley",
+    "Tall Trees",
+    "Great Plains"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2",
+    "ch3",
+    "ch4",
+    "ch6",
+    "ep"
+   ]
+  },
+  {
+   "id": "whitetail_buck",
+   "title": "Buck",
+   "animals": [
+    "Whitetail Buck"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Whitetail_Buck",
+   "where": "Matas perto de Ringneck Creek, ao norte de Rhodes.",
+   "regions": [
+    "Scarlett Meadows"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch3"
+   ]
+  },
+  {
+   "id": "bald_eagle",
+   "title": "Bald Eagle",
+   "animals": [
+    "Bald Eagle"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Bald_Eagle",
+   "where": "Montanhas de Ambarino e West Elizabeth.",
+   "regions": [
+    "Grizzlies East",
+    "Grizzlies West",
+    "Big Valley",
+    "Tall Trees",
+    "Great Plains"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch1",
+    "ch2",
+    "ep"
+   ]
+  },
+  {
+   "id": "cougar",
+   "title": "Cougar",
+   "animals": [
+    "Cougar"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Cougar",
+   "where": "New Austin, West Elizabeth e florestas remotas de New Hanover; também a oeste de Black Bone Forest.",
+   "regions": [
+    "New Austin",
+    "Big Valley",
+    "Tall Trees",
+    "Great Plains",
+    "Cumberland Forest",
+    "Roanoke Ridge"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2",
+    "ch6",
+    "ep"
+   ]
+  },
+  {
+   "id": "california_valley_coyote",
+   "title": "Coyote",
+   "animals": [
+    "California Valley Coyote"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/California_Valley_Coyote",
+   "where": "Quase todo o mapa; ex.: Eris Field (norte de Rhodes) e arredores de Armadillo.",
+   "regions": [
+    "New Austin",
+    "Big Valley",
+    "Tall Trees",
+    "Great Plains",
+    "Scarlett Meadows",
+    "Bayou Nwa",
+    "Bluewater Marsh",
+    "The Heartlands",
+    "Cumberland Forest",
+    "Roanoke Ridge"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2",
+    "ch3",
+    "ch4",
+    "ch6",
+    "ep"
+   ]
+  },
+  {
+   "id": "bull_location_and_perfect_pelt_hunting_guide",
+   "title": "Bull",
+   "animals": [
+    "Angus Bull",
+    "Devon Bull",
+    "Hereford Bull"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Bull_Location_and_Perfect_Pelt_Hunting_Guide",
+   "where": "Carmody Dell, a noroeste de Emerald Ranch.",
+   "regions": [
+    "The Heartlands"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2"
+   ]
+  },
+  {
+   "id": "american_bison",
+   "title": "American Bison",
+   "animals": [
+    "American Bison"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/American_Bison",
+   "where": "Planícies de The Heartlands (Twin Stack Pass, Heartland Overflow) e Great Plains, perto de Blackwater.",
+   "regions": [
+    "The Heartlands",
+    "Great Plains"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2",
+    "ep"
+   ]
+  },
+  {
+   "id": "little_egret",
+   "title": "Little Egret",
+   "animals": [
+    "Little Egret"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Little_Egret",
+   "where": "Rio Kamassa, em Bayou Nwa (aparecem em bandos).",
+   "regions": [
+    "Bayou Nwa"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch4"
+   ]
+  },
+  {
+   "id": "snowy_egret",
+   "title": "Snowy Egret",
+   "animals": [
+    "Snowy Egret"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Snowy_Egret",
+   "where": "Rio Kamassa, em Bayou Nwa (aparecem em bandos).",
+   "regions": [
+    "Bayou Nwa"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch4"
+   ]
+  },
+  {
+   "id": "reddish_egret",
+   "title": "Reddish Egret",
+   "animals": [
+    "Reddish Egret"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Reddish_Egret",
+   "where": "Rio Kamassa, em Bayou Nwa (aparecem em bandos).",
+   "regions": [
+    "Bayou Nwa"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch4"
+   ]
+  },
+  {
+   "id": "heron",
+   "title": "Heron",
+   "animals": [
+    "Great Blue Heron",
+    "Tricolored Heron"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Heron",
+   "where": "Beira d'água em Bayou Nwa, poças de Bluewater Marsh e margens do Flat Iron Lake.",
+   "regions": [
+    "Bayou Nwa",
+    "Bluewater Marsh",
+    "Scarlett Meadows"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch3",
+    "ch4"
+   ]
+  },
+  {
+   "id": "rocky_mountain_bull_elk",
+   "title": "Elk",
+   "animals": [
+    "Rocky Mountain Bull Elk",
+    "Rocky Mountain Cow Elk"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Rocky_Mountain_Bull_Elk",
+   "where": "Ambarino e norte de New Hanover, em montanhas perto de lagoas.",
+   "regions": [
+    "Grizzlies East",
+    "Grizzlies West",
+    "Cumberland Forest",
+    "Roanoke Ridge"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch1",
+    "ch2",
+    "ch6"
+   ]
+  },
+  {
+   "id": "american_red_fox",
+   "title": "Fox",
+   "animals": [
+    "American Red Fox",
+    "Silver Fox",
+    "American Gray Fox"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/American_Red_Fox",
+   "where": "Florestas e campos de West Elizabeth, New Hanover e Lemoyne; ex.: leste do Lago Owanjila.",
+   "regions": [
+    "Big Valley",
+    "Tall Trees",
+    "Great Plains",
+    "The Heartlands",
+    "Cumberland Forest",
+    "Roanoke Ridge",
+    "Scarlett Meadows",
+    "Bayou Nwa",
+    "Bluewater Marsh"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2",
+    "ch3",
+    "ch4",
+    "ch6",
+    "ep"
+   ]
+  },
+  {
+   "id": "gila_monster_location_and_perfect_pelt_hunting_guide",
+   "title": "Gila Monster",
+   "animals": [
+    "Banded Gila Monster"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Gila_Monster_Location_and_Perfect_Pelt_Hunting_Guide",
+   "where": "Desertos de New Austin, ao sul de Armadillo.",
+   "regions": [
+    "New Austin"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ep"
+   ]
+  },
+  {
+   "id": "iguana_location_and_perfect_pelt_hunting_guide",
+   "title": "Desert Iguana",
+   "animals": [
+    "Desert Iguana"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Iguana_Location_and_Perfect_Pelt_Hunting_Guide",
+   "where": "New Austin, nas margens do San Luis River.",
+   "regions": [
+    "New Austin"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ep"
+   ]
+  },
+  {
+   "id": "collared_peccary_pig_location_and_perfect_pelt_hunting_guide",
+   "title": "Collared Peccary",
+   "animals": [
+    "Collared Peccary"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Collared_Peccary_Pig_Location_and_Perfect_Pelt_Hunting_Guide",
+   "where": "New Austin, a sul de Tumbleweed.",
+   "regions": [
+    "New Austin"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ep"
+   ]
+  },
+  {
+   "id": "moose_location_and_perfect_pelt_hunting_guide",
+   "title": "Moose",
+   "animals": [
+    "Western Bull Moose",
+    "Western Moose"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Moose_Location_and_Perfect_Pelt_Hunting_Guide",
+   "where": "Em volta do Lago Owanjila, a oeste de Strawberry.",
+   "regions": [
+    "Big Valley"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2",
+    "ep"
+   ]
+  },
+  {
+   "id": "alpine_goat",
+   "title": "Goat",
+   "animals": [
+    "Alpine Goat"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Alpine_Goat",
+   "where": "Downes Ranch, a sudoeste de Valentine.",
+   "regions": [
+    "The Heartlands"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2"
+   ]
+  },
+  {
+   "id": "angus_ox",
+   "title": "Ox",
+   "animals": [
+    "Angus Ox",
+    "Devon Ox"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Angus_Ox",
+   "where": "Ranchos e fazendas de West Elizabeth, New Hanover e Lemoyne.",
+   "regions": [
+    "Big Valley",
+    "Tall Trees",
+    "Great Plains",
+    "The Heartlands",
+    "Cumberland Forest",
+    "Roanoke Ridge",
+    "Scarlett Meadows",
+    "Bayou Nwa",
+    "Bluewater Marsh"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2",
+    "ch3",
+    "ch4",
+    "ch6",
+    "ep"
+   ]
+  },
+  {
+   "id": "panther_location_and_perfect_pelt_hunting_guide",
+   "title": "Panther",
+   "animals": [
+    "Florida Panther"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Panther_Location_and_Perfect_Pelt_Hunting_Guide",
+   "where": "Áreas alagadas e florestadas remotas de Lemoyne.",
+   "regions": [
+    "Bayou Nwa",
+    "Bluewater Marsh"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch4"
+   ]
+  },
+  {
+   "id": "berkshire_pig",
+   "title": "Pig",
+   "animals": [
+    "Berkshire Pig",
+    "Big China Pig",
+    "Old Spot Pig"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Berkshire_Pig",
+   "where": "Ranchos e cidades de New Hanover; ex.: Downes Ranch.",
+   "regions": [
+    "The Heartlands",
+    "Cumberland Forest",
+    "Roanoke Ridge"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2",
+    "ch6"
+   ]
+  },
+  {
+   "id": "american_muskrat",
+   "title": "Muskrat",
+   "animals": [
+    "American Muskrat"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/American_Muskrat",
+   "where": "Rios e margens de todos os estados; ex.: Bluewater Marsh, ao norte de Saint Denis.",
+   "regions": [
+    "New Austin",
+    "Big Valley",
+    "Tall Trees",
+    "Great Plains",
+    "Scarlett Meadows",
+    "Bayou Nwa",
+    "Bluewater Marsh",
+    "The Heartlands",
+    "Cumberland Forest",
+    "Roanoke Ridge"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2",
+    "ch3",
+    "ch4",
+    "ch6",
+    "ep"
+   ]
+  },
+  {
+   "id": "american_pronghorn_buck",
+   "title": "Pronghorn",
+   "animals": [
+    "American Pronghorn Buck",
+    "American Pronghorn Doe"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/American_Pronghorn_Buck",
+   "where": "Campos abertos de New Hanover e West Elizabeth; ex.: margem norte do Flat Iron Lake.",
+   "regions": [
+    "The Heartlands",
+    "Big Valley",
+    "Great Plains"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2",
+    "ep"
+   ]
+  },
+  {
+   "id": "virginia_opossum",
+   "title": "Opossum",
+   "animals": [
+    "Virginia Opossum"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Virginia_Opossum",
+   "where": "A oeste do Rio Kamassa e de Lagras.",
+   "regions": [
+    "Bayou Nwa"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch4"
+   ]
+  },
+  {
+   "id": "california_quail",
+   "title": "California Quail",
+   "animals": [
+    "California Quail"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/California_Quail",
+   "where": "West Elizabeth, perto de Diablo Ridge.",
+   "regions": [
+    "Big Valley",
+    "Tall Trees",
+    "Great Plains"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2",
+    "ep"
+   ]
+  },
+  {
+   "id": "ram_location_and_perfect_pelt_hunting_guide",
+   "title": "Bighorn Ram",
+   "animals": [
+    "Sierra Nevada Bighorn Ram",
+    "Rocky Mountain Bighorn Ram"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Ram_Location_and_Perfect_Pelt_Hunting_Guide",
+   "where": "Região das Grizzlies; ex.: Cattail Pond, nordeste de Wallace Station.",
+   "regions": [
+    "Grizzlies East",
+    "Grizzlies West"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch1",
+    "ch2"
+   ]
+  },
+  {
+   "id": "sheep_location_and_perfect_pelt_hunting_guide",
+   "title": "Sheep",
+   "animals": [
+    "Desert Bighorn Sheep",
+    "Sierra Nevada Bighorn Sheep",
+    "Merino Sheep"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Sheep_Location_and_Perfect_Pelt_Hunting_Guide",
+   "where": "Desert Bighorn em New Austin; também perto de Cattail Pond, nordeste de Wallace Station.",
+   "regions": [
+    "New Austin",
+    "Grizzlies East"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2",
+    "ep"
+   ]
+  },
+  {
+   "id": "north_american_raccoon",
+   "title": "Raccoon",
+   "animals": [
+    "North American Raccoon"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/North_American_Raccoon",
+   "where": "Lemoyne, New Hanover e West Elizabeth.",
+   "regions": [
+    "Scarlett Meadows",
+    "Bayou Nwa",
+    "Bluewater Marsh",
+    "The Heartlands",
+    "Cumberland Forest",
+    "Roanoke Ridge",
+    "Big Valley",
+    "Tall Trees",
+    "Great Plains"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2",
+    "ch3",
+    "ch4",
+    "ch6",
+    "ep"
+   ]
+  },
+  {
+   "id": "snake_location_and_perfect_pelt_hunting_guide",
+   "title": "Water Snakes",
+   "animals": [
+    "Northern Water Snake",
+    "Midland Water Snake",
+    "Cottonmouth Snake"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Snake_Location_and_Perfect_Pelt_Hunting_Guide",
+   "where": "Margens de Roanoke Ridge e pântanos de Lemoyne (Bayou Nwa, Bluewater Marsh).",
+   "regions": [
+    "Roanoke Ridge",
+    "Bayou Nwa",
+    "Bluewater Marsh"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch4",
+    "ch6"
+   ]
+  },
+  {
+   "id": "striped_skunk",
+   "title": "Skunk",
+   "animals": [
+    "Striped Skunk"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Striped_Skunk",
+   "where": "Eris Field, em Lemoyne.",
+   "regions": [
+    "Scarlett Meadows"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch3"
+   ]
+  },
+  {
+   "id": "american_red_squirrel",
+   "title": "Squirrel",
+   "animals": [
+    "American Red Squirrel",
+    "Western Gray Squirrel",
+    "Black Squirrel"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/American_Red_Squirrel",
+   "where": "Florestas de West Elizabeth e New Hanover; ex.: matas ao norte de Clemens Point.",
+   "regions": [
+    "Big Valley",
+    "Tall Trees",
+    "Great Plains",
+    "The Heartlands",
+    "Cumberland Forest",
+    "Roanoke Ridge",
+    "Scarlett Meadows"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2",
+    "ch3",
+    "ch6",
+    "ep"
+   ]
+  },
+  {
+   "id": "gray_wolf",
+   "title": "Wolf",
+   "animals": [
+    "Gray Wolf",
+    "Timber Wolf"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Gray_Wolf",
+   "where": "Big Valley e norte de Tall Trees.",
+   "regions": [
+    "Big Valley",
+    "Tall Trees"
+   ],
+   "legendary": false,
+   "chapters": [
+    "ch2",
+    "ep"
+   ]
+  },
+  {
+   "id": "legendary_buck",
+   "title": "Legendary Buck",
+   "animals": [
+    "Legendary Buck"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Legendary_Buck",
+   "where": "Floresta queimada ao pé do Mount Shann, noroeste de Strawberry.",
+   "regions": [
+    "Big Valley"
+   ],
+   "legendary": true,
+   "chapters": [
+    "ch2",
+    "ep"
+   ]
+  },
+  {
+   "id": "legendary_bear",
+   "title": "Legendary Bharati Grizzly Bear",
+   "animals": [
+    "Legendary Bharati Grizzly Bear"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Legendary_Bear",
+   "where": "Ao norte de O'Creagh's Run, sul de Grizzlies East.",
+   "regions": [
+    "Grizzlies East"
+   ],
+   "legendary": true,
+   "chapters": [
+    "ch2"
+   ]
+  },
+  {
+   "id": "legendary_bull_gator",
+   "title": "Legendary Bull Gator",
+   "animals": [
+    "Legendary Bull Gator"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Legendary_Bull_Gator",
+   "where": "Pântanos ao sul de Lagras. Só aparece a partir do Capítulo 6 (depois de That's Murfree Country).",
+   "regions": [
+    "Bayou Nwa"
+   ],
+   "legendary": true,
+   "chapters": [
+    "ch6",
+    "ep"
+   ]
+  },
+  {
+   "id": "legendary_white_bison",
+   "title": "Legendary White Bison",
+   "animals": [
+    "Legendary White Bison"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Legendary_White_Bison",
+   "where": "Margem norte do Lake Isabella.",
+   "regions": [
+    "Grizzlies West"
+   ],
+   "legendary": true,
+   "chapters": [
+    "ch2"
+   ]
+  },
+  {
+   "id": "legendary_beaver",
+   "title": "Legendary Beaver",
+   "animals": [
+    "Legendary Beaver"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Legendary_Beaver",
+   "where": "Sudeste do Elysian Pool, a oeste de Van Horn.",
+   "regions": [
+    "Roanoke Ridge"
+   ],
+   "legendary": true,
+   "chapters": [
+    "ch6"
+   ]
+  },
+  {
+   "id": "legendary_boar",
+   "title": "Legendary Boar",
+   "animals": [
+    "Legendary Boar"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Legendary_Boar",
+   "where": "Noroeste de Bluewater Marsh.",
+   "regions": [
+    "Bluewater Marsh"
+   ],
+   "legendary": true,
+   "chapters": [
+    "ch4"
+   ]
+  },
+  {
+   "id": "legendary_tatanka_bison",
+   "title": "Legendary Tatanka Bison",
+   "animals": [
+    "Legendary Tatanka Bison"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Legendary_Tatanka_Bison",
+   "where": "Hennigan's Stead, ao sul de Stillwater Creek.",
+   "regions": [
+    "New Austin"
+   ],
+   "legendary": true,
+   "chapters": [
+    "ep"
+   ]
+  },
+  {
+   "id": "legendary_ram_location,_skin,_and_kill_guide",
+   "title": "Legendary Big Horn Ram",
+   "animals": [
+    "Legendary Big Horn Ram"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Legendary_Ram_Location,_Skin,_and_Kill_Guide",
+   "where": "Morros ao norte da ferrovia, leste de Cattail Pond (do outro lado do Rio Dakota, a leste de Valentine).",
+   "regions": [
+    "Grizzlies East",
+    "Cumberland Forest"
+   ],
+   "legendary": true,
+   "chapters": [
+    "ch2"
+   ]
+  },
+  {
+   "id": "legendary_moose",
+   "title": "Legendary Moose",
+   "animals": [
+    "Legendary Moose"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Legendary_Moose",
+   "where": "Extremo nordeste do mapa, seguindo os trilhos ao norte de Annesburg.",
+   "regions": [
+    "Roanoke Ridge"
+   ],
+   "legendary": true,
+   "chapters": [
+    "ch6"
+   ]
+  },
+  {
+   "id": "legendary_elk",
+   "title": "Legendary Elk",
+   "animals": [
+    "Legendary Elk"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Legendary_Elk",
+   "where": "Leste de Bacchus Station, na divisa New Hanover / Ambarino.",
+   "regions": [
+    "Grizzlies East",
+    "Cumberland Forest"
+   ],
+   "legendary": true,
+   "chapters": [
+    "ch2"
+   ]
+  },
+  {
+   "id": "legendary_coyote",
+   "title": "Legendary Coyote",
+   "animals": [
+    "Legendary Coyote"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Legendary_Coyote",
+   "where": "Sudoeste de Dewberry Creek, Scarlett Meadows.",
+   "regions": [
+    "Scarlett Meadows"
+   ],
+   "legendary": true,
+   "chapters": [
+    "ch3"
+   ]
+  },
+  {
+   "id": "legendary_fox",
+   "title": "Legendary Fox",
+   "animals": [
+    "Legendary Fox"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Legendary_Fox",
+   "where": "Leste de Mattock Pond, ao norte de Rhodes.",
+   "regions": [
+    "Scarlett Meadows"
+   ],
+   "legendary": true,
+   "chapters": [
+    "ch3"
+   ]
+  },
+  {
+   "id": "legendary_pronghorn",
+   "title": "Legendary Pronghorn",
+   "animals": [
+    "Legendary Pronghorn"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Legendary_Pronghorn",
+   "where": "New Austin, a leste/sudeste de Fort Mercer.",
+   "regions": [
+    "New Austin"
+   ],
+   "legendary": true,
+   "chapters": [
+    "ep"
+   ]
+  },
+  {
+   "id": "legendary_cougar",
+   "title": "Legendary Cougar",
+   "animals": [
+    "Legendary Cougar"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Legendary_Cougar",
+   "where": "Oeste de Tumbleweed, em Gaptooth Ridge.",
+   "regions": [
+    "New Austin"
+   ],
+   "legendary": true,
+   "chapters": [
+    "ep"
+   ]
+  },
+  {
+   "id": "legendary_wolf",
+   "title": "Legendary Wolf",
+   "animals": [
+    "Legendary Wolf"
+   ],
+   "url": "https://www.ign.com/wikis/red-dead-redemption-2/Legendary_Wolf",
+   "where": "Cotorra Springs, Grizzlies East.",
+   "regions": [
+    "Grizzlies East"
+   ],
+   "legendary": true,
+   "chapters": [
+    "ch2"
+   ]
+  }
+ ],
+ "unlisted": [
+  "Little Brown Rat",
+  "American Bullfrog",
+  "Northern Cardinal",
+  "American Domestic Cat",
+  "Cedar Waxwing",
+  "Dominique Chicken",
+  "Domonique Rooster",
+  "Java Chicken",
+  "Java Rooster",
+  "Leghorn Chicken",
+  "Leghorn Rooster",
+  "Greater Prairie Chicken",
+  "Western Chipmunk",
+  "California Condor",
+  "Double-Created Cormorant",
+  "Neotropic Cormorant",
+  "Florida Cracker Cow",
+  "Cuban Land Crab",
+  "Red Swamp Crayfish",
+  "Whooping Crane",
+  "Sandhill Crane",
+  "American Crow",
+  "American Fox Hound",
+  "Australian Shepherd",
+  "Bloodhound",
+  "Bluetick Coonhound",
+  "Border Collie",
+  "Catahoula Cur",
+  "Chesapeake Bay Retriever",
+  "Siberian Husky",
+  "Labrador Retriever",
+  "Poodle",
+  "Mutt",
+  "Rufus",
+  "Standard Donkey",
+  "Mallard Duck",
+  "Pekin Duck",
+  "Golden Eagle",
+  "Canada Goose",
+  "Ferruginous Hawk",
+  "Red-tailed Hawk",
+  "Rough-legged Hawk",
+  "Green Iguana",
+  "Common Loon",
+  "Pacific Loon",
+  "Yellow-billed Loon",
+  "Mule",
+  "Baltimore Oriole",
+  "Hooded Oriole",
+  "California Horned Owl",
+  "Coastal Horned Owl",
+  "Great Horned Owl",
+  "Panther",
+  "Carolina Parakeet",
+  "Blue and Yellow Macaw",
+  "Great green Macaw",
+  "Scarlet Macaw",
+  "American White Pelican",
+  "Brown Pelican",
+  "Ring-necked Pheasant",
+  "Chinese Ring-Necked Pheasant",
+  "Band-tailed Pigeon",
+  "Rock Pigeon",
+  "Sonoran Pronghord Buck",
+  "Sonoran Pronghorn Doe",
+  "Baja California Pronghorn Buck",
+  "Baja California Pronghorn Doe",
+  "Desert Bighorn Ram",
+  "Rocky Mountain Bighorn Sheep",
+  "Black-Tailed Jackrabbit",
+  "Black Rat",
+  "Brown Rat",
+  "Western Raven",
+  "Red-footed Booby",
+  "American Robin",
+  "Roseate Spoonbill",
+  "Herring Gull",
+  "Laughing Gull",
+  "Ring-Billed Gull",
+  "Red Boa Snake",
+  "Rainbow Boa Snake",
+  "Sunglow Boa Snake",
+  "Diamondback Rattlesnake",
+  "Fer-de-Lance Snake",
+  "Black-tailed Rattlesnake",
+  "Timber Rattlesnake",
+  "Northern Copperhead Snake",
+  "Southern Copperhead Snake",
+  "Scarlet Tanager Songbird",
+  "Western Tanager Songbird",
+  "Eurasian Tree Sparrow",
+  "American Tree Sparrow",
+  "Golden Crowned Sparrow",
+  "Western Toad",
+  "Sonoran Desert Toad",
+  "Eastern Wild Turkey",
+  "Rio Grande Wild Turkey",
+  "Alligator Snapping Turtle",
+  "Eastern Turkey Vulture",
+  "Western Turkey Vulture",
+  "Red-bellied Woodpecker",
+  "Pileated Woodpecker",
+  "Legendary Jaguar"
+ ]
+}
