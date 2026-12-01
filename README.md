@@ -24,6 +24,14 @@ as planilhas **"The Schedule"** do guia
   único ponto de interesse que conta para os 100%. Por isso todos os pontos desta aba ficam
   marcados como *Não conta p/ 100%*. A IGN só dá o nome, então cada ponto tem um botão
   **Buscar vídeo**, que abre a busca no YouTube.
+- **22 pedidos do acampamento** (*item requests* dos companheiros), segundo o
+  [guia da Game Rant](https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/),
+  numa aba **Pedidos do acampamento** no capítulo em que cada pedido começa a aparecer:
+  15 no Cap. 2, 5 no Cap. 3 e 2 no Epílogo. Cada card mostra quando o pedido fica
+  disponível (muitos valem do Cap. 2 ao 4), como ele aparece no acampamento, onde achar o
+  item e a recompensa, com os botões **Buscar vídeo** e **Guia Game Rant**. Os pedidos não
+  contam para os 100% e ficam marcados como opcionais. Completar 5 deles desbloqueia o
+  troféu "Errand Boy".
 - **Animais da região** (botão 🐾 em cada capítulo): uma lista de consulta, sem checklist, com
   os animais que o [guia de animais da IGN](https://www.ign.com/wikis/red-dead-redemption-2/Animals)
   situa nas regiões perto do acampamento. Cada espécie tem um botão **Guia IGN** que abre a
@@ -49,8 +57,9 @@ Itens marcados como **"Non 100%"** no guia (ex.: pegar a barra de ouro) aparecem
 etiqueta *Não conta p/ 100%* e podem ser ocultados pelo menu.
 
 **Backup:** como o progresso fica só no aparelho, desinstalar o app apaga tudo. Use
-*⋮ → Exportar progresso* de vez em quando. Ele gera um código curto (`RDR2-537-…`), que
-você cola de volta em *Importar progresso*.
+*⋮ → Exportar progresso* de vez em quando. Ele gera um código (`RDR2v2-…`), que você cola de volta em
+*Importar progresso*. O código guarda os IDs das tarefas, então continua valendo quando o
+app ganha seções novas. Os códigos antigos (`RDR2-489-…`, `RDR2-537-…`) também são aceitos.
 
 ## Como instalar no celular
 
@@ -84,14 +93,15 @@ No fim da execução, baixe o APK em **Artifacts**.
 ## Estrutura
 
 ```
-assets/data/schedule.json   ← todas as tarefas e vídeos extraídos do guia
+assets/data/schedule.json   ← tarefas do guia + pontos de interesse + pedidos do acampamento
 assets/data/animals.json    ← animais da IGN por região e capítulo
 lib/models.dart             ← Guide / Chapter / Section / Task / Video
-lib/progress_store.dart     ← progresso local + backup
+lib/progress_store.dart     ← progresso local
+lib/backup.dart             ← códigos de backup (formato novo e antigos)
 lib/screens/                ← início, capítulo, busca
 lib/widgets/                ← card da tarefa, menu, componentes
 ```
 
 Para corrigir ou acrescentar uma tarefa, edite `schedule.json`. O progresso é guardado
-pelo `id` de cada tarefa (ex.: `ch3-s5-12`). Se você mudar a ordem, os backups antigos
-deixam de valer.
+pelo `id` de cada tarefa (ex.: `ch3-s5-12`, `ch2-req-07`). Não renumere IDs existentes:
+acrescente tarefas novas no fim da seção, ou em seções novas.

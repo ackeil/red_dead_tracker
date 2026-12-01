@@ -2,27 +2,35 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart' show rootBundle;
 
-/// Um link do YouTube: vídeo único (opcionalmente com tempo inicial),
-/// playlist ou uma busca (usada nos pontos de interesse).
+/// Um link da tarefa: vídeo do YouTube (opcionalmente com tempo inicial),
+/// playlist, busca no YouTube (pontos de interesse, pedidos) ou um link
+/// comum para um guia ([url] + [label]).
 class Video {
-  const Video({this.id, this.start, this.list, this.search});
+  const Video({this.id, this.start, this.list, this.search, this.url, this.label});
 
   factory Video.fromJson(Map<String, dynamic> j) => Video(
         id: j['id'] as String?,
         start: j['t'] as int?,
         list: j['list'] as String?,
         search: j['search'] as String?,
+        url: j['url'] as String?,
+        label: j['label'] as String?,
       );
 
   final String? id;
   final int? start;
   final String? list;
   final String? search;
+  final String? url;
+  final String? label;
 
+  bool get isLink => url != null;
   bool get isSearch => search != null;
   bool get isPlaylist => id == null && list != null;
 
   Uri get uri {
+    final link = url;
+    if (link != null) return Uri.parse(link);
     final vid = id;
     if (vid != null) {
       return Uri.https('www.youtube.com', '/watch', {

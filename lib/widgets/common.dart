@@ -45,6 +45,9 @@ CategoryStyle categoryStyle(String activity) {
   }
   if (has('bounty')) return const CategoryStyle(Icons.gavel, Color(0xFFCFAA3A));
   if (has('explorer')) return const CategoryStyle(Icons.explore, Color(0xFF63B5AC));
+  if (has('item request')) {
+    return const CategoryStyle(Icons.card_giftcard, Color(0xFFE57F84));
+  }
   if (has('point of interest')) {
     return const CategoryStyle(Icons.travel_explore, Color(0xFF4DB6C9));
   }

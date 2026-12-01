@@ -38,14 +38,13 @@ class AppMenu extends StatelessWidget {
   Future<void> _onSelected(BuildContext context, String value) async {
     final scope = AppScope.read(context);
     final store = scope.store;
-    final ids = scope.guide.orderedIds;
     switch (value) {
       case 'hide_done':
         store.hideDone = !store.hideDone;
       case 'hide_optional':
         store.hideOptional = !store.hideOptional;
       case 'export':
-        final code = store.exportCode(ids);
+        final code = store.exportCode();
         await Clipboard.setData(ClipboardData(text: code));
         if (!context.mounted) return;
         await showDialog<void>(
@@ -125,7 +124,7 @@ class AppMenu extends StatelessWidget {
                 controller: controller,
                 maxLines: 3,
                 decoration: InputDecoration(
-                  hintText: 'RDR2-537-…',
+                  hintText: 'RDR2v2-…',
                   errorText: error,
                   border: const OutlineInputBorder(),
                 ),

@@ -46,6 +46,7 @@ class _TaskCardState extends State<TaskCard> {
   }
 
   String _videoLabel(Video v, int index, int count) {
+    if (v.isLink) return v.label ?? 'Abrir guia';
     if (v.isSearch) return 'Buscar vídeo';
     if (v.isPlaylist) return 'Playlist';
     final base = count > 1 ? 'Vídeo ${index + 1}' : 'Vídeo';
@@ -163,7 +164,9 @@ class _TaskCardState extends State<TaskCard> {
                               FilledButton.tonalIcon(
                                 onPressed: () => openVideo(context, task.videos[i]),
                                 icon: Icon(
-                                  task.videos[i].isSearch
+                                  task.videos[i].isLink
+                                      ? Icons.open_in_new
+                                      : task.videos[i].isSearch
                                       ? Icons.youtube_searched_for
                                       : task.videos[i].isPlaylist
                                           ? Icons.playlist_play

@@ -1506,6 +1506,282 @@
      ]
     },
     {
+     "id": "ch2-req",
+     "title": "Pedidos do acampamento",
+     "tasks": [
+      {
+       "id": "ch2-req-01",
+       "activity": "Item Request",
+       "name": "Abigail Marston: Five dollars",
+       "location": "Acampamento (barraca da Abigail)",
+       "icon": "",
+       "notes": "Disponível: Cap. 2. Como aparece: Abigail conversa com o Jack sobre as roupas dele na barraca. Ofereça $5. Recompensa: apenas honra. É o mais fácil. Completar 5 pedidos desbloqueia o troféu \"Errand Boy\".",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Abigail Marston Five dollars item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
+        }
+       ]
+      },
+      {
+       "id": "ch2-req-02",
+       "activity": "Item Request",
+       "name": "Jack Marston: Penny Dreadful (comic book)",
+       "location": "Escola de Pleasance (abandonada), Scarlett Meadows, Lemoyne",
+       "icon": "",
+       "notes": "Disponível: Cap. 2. Como aparece: Acontece durante a missão \"A Fisher of Men\". Recompensa: barra de chocolate.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Jack Marston Penny Dreadful item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
+        }
+       ]
+      },
+      {
+       "id": "ch2-req-03",
+       "activity": "Item Request",
+       "name": "Jack Marston: Thimble",
+       "location": "Saque de corpos (aleatório)",
+       "icon": "",
+       "notes": "Disponível: Cap. 2. Como aparece: Jack aparece no acampamento preocupado por ter perdido o dedal da mãe. Recompensa: um desenho do Jack.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Jack Marston Thimble item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
+        }
+       ]
+      },
+      {
+       "id": "ch2-req-04",
+       "activity": "Item Request",
+       "name": "Mary-Beth Gaskill: Fountain pen",
+       "location": "Osman Grove, a sudeste de Emerald Station",
+       "icon": "",
+       "notes": "Disponível: Cap. 2. Como aparece: Interrompa a Mary-Beth quando ela estiver escrevendo no diário. Recompensa: aliança de ouro (vende bem).",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Mary-Beth Gaskill Fountain pen item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
+        }
+       ]
+      },
+      {
+       "id": "ch2-req-05",
+       "activity": "Item Request",
+       "name": "Javier Escuella: Oleander Sage",
+       "location": "Margens de rio em Bayou Nwa (aparece em várias áreas)",
+       "icon": "",
+       "notes": "Disponível: Cap. 2. Como aparece: Fale com o Javier na mesa do acampamento enquanto ele envenena facas. Recompensa: facas envenenadas.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Javier Escuella Oleander Sage item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
+        }
+       ]
+      },
+      {
+       "id": "ch2-req-06",
+       "activity": "Item Request",
+       "name": "Simon Pearson: Naval compass",
+       "location": "Casa de barcos da Braithwaite Manor, Scarlett Meadows",
+       "icon": "",
+       "notes": "Disponível: Cap. 2. Como aparece: Jogue pôquer no acampamento entre 8h e 14h. O Pearson comenta da bússola perdida. Recompensa: rum de Guarma. Dá para pegar sem violência.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Simon Pearson Naval compass item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
+        }
+       ]
+      },
+      {
+       "id": "ch2-req-07",
+       "activity": "Item Request",
+       "name": "Sean MacGuire: Kentucky Bourbon",
+       "location": "Lojas gerais (General Store)",
+       "icon": "",
+       "notes": "Disponível: Cap. 2 ou 3. Como aparece: Entre 12h e 18h, fale com o Sean enquanto ele prepara bombas incendiárias. Recompensa: bombas incendiárias.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Sean MacGuire Kentucky Bourbon item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
+        }
+       ]
+      },
+      {
+       "id": "ch2-req-08",
+       "activity": "Item Request",
+       "name": "Simon Pearson: Dead rabbit",
+       "location": "Caça (qualquer lugar)",
+       "icon": "",
+       "notes": "Disponível: Cap. 2 a 4. Como aparece: Fale com o Pearson enquanto ele cozinha, por volta das 8h às 12h. O difícil é o pedido aparecer. Recompensa: Scout Jacket.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Simon Pearson Dead rabbit item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
+        }
+       ]
+      },
+      {
+       "id": "ch2-req-09",
+       "activity": "Item Request",
+       "name": "Bill Williamson: Hair Pomade",
+       "location": "Saque (quase qualquer lugar) ou lojas gerais",
+       "icon": "",
+       "notes": "Disponível: Cap. 2 a 4. Como aparece: O Bill pede pomada para o Arthur. Recompensa: munição de alta velocidade (as fontes divergem: repetidora ou revólver).",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Bill Williamson Hair Pomade item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
+        }
+       ]
+      },
+      {
+       "id": "ch2-req-10",
+       "activity": "Item Request",
+       "name": "Charles Smith: Moonshine",
+       "location": "Fences (receptadores)",
+       "icon": "",
+       "notes": "Disponível: Cap. 2 a 4. Como aparece: Pergunte ao Charles enquanto ele faz flechas de fogo. Recompensa: flechas incendiárias.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Charles Smith Moonshine item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
+        }
+       ]
+      },
+      {
+       "id": "ch2-req-11",
+       "activity": "Item Request",
+       "name": "Charles Smith: Oleander Sage",
+       "location": "Margens de rio em Bayou Nwa",
+       "icon": "",
+       "notes": "Disponível: Cap. 2 a 4. Como aparece: Vem depois do pedido do Moonshine. Recompensa: flechas envenenadas.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Charles Smith Oleander Sage item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
+        }
+       ]
+      },
+      {
+       "id": "ch2-req-12",
+       "activity": "Item Request",
+       "name": "Hosea Matthews: The Case of the Shrew in the Fog (book)",
+       "location": "Mesa de centro de uma casa em Hagen Orchards, Bayou Nwa",
+       "icon": "",
+       "notes": "Disponível: Cap. 2 a 4. Como aparece: Pegue o livro \"The Tale of the Deceitful German\" no acampamento. Se o Hosea vir você lendo (8h–20h), ele pede este outro. Recompensa: isca de predador.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Hosea Matthews The Case of the Shrew in the Fog item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
+        }
+       ]
+      },
+      {
+       "id": "ch2-req-13",
+       "activity": "Item Request",
+       "name": "Dutch van der Linde: Pipe",
+       "location": "Cabana Vetter's Echo, West Elizabeth",
+       "icon": "",
+       "notes": "Disponível: Cap. 2 a 4. Como aparece: Pergunte ao Dutch sobre o charuto, do lado de fora da barraca dele. Recompensa: esporas. Cuidado: um urso vive na cabana.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Dutch van der Linde Pipe item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
+        }
+       ]
+      },
+      {
+       "id": "ch2-req-14",
+       "activity": "Item Request",
+       "name": "Susan Grimshaw: Two herbs (Creeping Thyme, Oregano or Wild Mint)",
+       "location": "Creeping Thyme perto de Citadel Rock, fora de Valentine",
+       "icon": "",
+       "notes": "Disponível: Cap. 2 a 4. Como aparece: A Susan pede ervas para o ensopado do Pearson. Servem duas quaisquer das três. Recompensa: Miracle Tonic.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Susan Grimshaw Two herbs (Creeping Thyme, Oregano or Wild Mint) item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
+        }
+       ]
+      },
+      {
+       "id": "ch2-req-15",
+       "activity": "Item Request",
+       "name": "Lenny Summers: Pocket watch",
+       "location": "Cabanas, casas ou corpos (tiroteios são boa fonte)",
+       "icon": "",
+       "notes": "Disponível: Cap. 2 a 4. Como aparece: Conversa aleatória na fogueira, entre 20h e 3h. Recompensa: dinamite.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Lenny Summers Pocket watch item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "id": "ch2-poi",
      "title": "Pontos de interesse",
      "tasks": [
@@ -3397,6 +3673,102 @@
        "videos": [
         {
          "id": "qFVpAHpBhTw"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch3-req",
+     "title": "Pedidos do acampamento",
+     "tasks": [
+      {
+       "id": "ch3-req-01",
+       "activity": "Item Request",
+       "name": "Tilly Jackson: Necklace",
+       "location": "Esconderijos de gangues, casas e cabanas",
+       "icon": "",
+       "notes": "Disponível: Cap. 3. Como aparece: Jogue dominó com a Tilly em Clemens Point. Recompensa: 2 Health Cures.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Tilly Jackson Necklace item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
+        }
+       ]
+      },
+      {
+       "id": "ch3-req-02",
+       "activity": "Item Request",
+       "name": "Hosea Matthews: American Ginseng",
+       "location": "Sul de Cumberland Forest, com vista para os trilhos",
+       "icon": "",
+       "notes": "Disponível: Cap. 3. Como aparece: Pergunte ao Hosea sobre os remédios dele na mesa do acampamento. Recompensa: Health Cure.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Hosea Matthews American Ginseng item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
+        }
+       ]
+      },
+      {
+       "id": "ch3-req-03",
+       "activity": "Item Request",
+       "name": "Molly O'Shea: Pocket mirror",
+       "location": "Martha's Swain (casa), a leste de Three Sisters, Ambarino, ao lado dos trilhos",
+       "icon": "",
+       "notes": "Disponível: Cap. 3. Como aparece: A Molly comenta que o espelho dela quebrou. Recompensa: charuto.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Molly O'Shea Pocket mirror item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
+        }
+       ]
+      },
+      {
+       "id": "ch3-req-04",
+       "activity": "Item Request",
+       "name": "Kieran Duffy: Two Burdock Roots",
+       "location": "Margens de rio no oeste de Great Plains",
+       "icon": "",
+       "notes": "Disponível: Cap. 3. Como aparece: Entre 12h e 18h em Clemens Point, o Kieran está escovando um cavalo. Recompensa: estimulante para cavalo e receita de ração nutritiva.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Kieran Duffy Two Burdock Roots item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
+        }
+       ]
+      },
+      {
+       "id": "ch3-req-05",
+       "activity": "Item Request",
+       "name": "Sadie Adler: Harmonica",
+       "location": "Granger's Hoggery, a leste de Flatneck Station e ao norte do Flat Iron Lake",
+       "icon": "",
+       "notes": "Disponível: Cap. 3 ou 4. Como aparece: Acontece durante a missão \"Further Questions of Female Suffrage\". Recompensa: Gun Oil (vale fazer cedo, é útil o jogo todo). Se você pegou a gaita na cabana do Emmet Granger no Cap. 2 (Parte VI), já está com ela.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Sadie Adler Harmonica item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
         }
        ]
       }
@@ -7313,6 +7685,48 @@
      ]
     },
     {
+     "id": "ep-req",
+     "title": "Pedidos do acampamento",
+     "tasks": [
+      {
+       "id": "ep-req-01",
+       "activity": "Item Request",
+       "name": "Charles Smith: Eagle feather",
+       "location": "West Elizabeth, principalmente o Lower Montana River em direção a Aurora Basin",
+       "icon": "",
+       "notes": "Disponível: Epílogo, Parte 2. Como aparece: O Charles está martelando pregos no celeiro novo. Recompensa: Horse Reviver.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Charles Smith Eagle feather item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
+        }
+       ]
+      },
+      {
+       "id": "ep-req-02",
+       "activity": "Item Request",
+       "name": "Uncle: Home remedy ingredients",
+       "location": "Loja geral (bourbon e pomada), estábulos (peppermint), margens de rio em Lemoyne (milkweed, ex.: Dewberry Creek) e skunk (Tall Trees é o mais perto)",
+       "icon": "",
+       "notes": "Disponível: depois da história (pós-jogo). Como aparece: Ele pede Kentucky Bourbon, Hair Pomade, Peppermint, Milkweed e um Skunk. Recompensa: Tornado Boots, Classic Frock Coat, Drifter Hat e Frontier Vest.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Uncle Home remedy ingredients item request"
+        },
+        {
+         "url": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/",
+         "label": "Guia Game Rant"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "id": "ep-poi",
      "title": "Pontos de interesse",
      "tasks": [
@@ -7531,5 +7945,6 @@
    ]
   }
  ],
- "poiSource": "https://www.ign.com/wikis/red-dead-redemption-2/Points_of_Interest"
+ "poiSource": "https://www.ign.com/wikis/red-dead-redemption-2/Points_of_Interest",
+ "requestsSource": "https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/"
 }

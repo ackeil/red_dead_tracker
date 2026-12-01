@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'backup.dart';
 import 'models.dart';
 
 /// Guarda o progresso no próprio celular (SharedPreferences).
@@ -72,35 +73,13 @@ class ProgressStore extends ChangeNotifier {
     _prefs.setStringList(_kDone, _done.toList()..sort());
   }
 
-  /// Código curto de backup: 1 bit por tarefa, na ordem do roteiro.
-  String exportCode(List<String> orderedIds) {
-    final bytes = Uint8List((orderedIds.length + 7) ~/ 8);
-    for (var i = 0; i < orderedIds.length; i++) {
-      if (_done.contains(orderedIds[i])) bytes[i >> 3] |= 1 << (i & 7);
-    }
-    return 'RDR2-${orderedIds.length}-${base64Url.encode(bytes)}';
-  }
+  /// Código de backup do progresso (ver [encodeBackup]).
+  String exportCode() => encodeBackup(_done);
 
-  /// Restaura um código gerado por [exportCode]. Retorna quantas tarefas
-  /// ficaram marcadas. Lança [FormatException] se o código for inválido.
+  /// Restaura um código de backup. Retorna quantas tarefas ficaram marcadas.
+  /// Lança [FormatException] se o código for inválido.
   int importCode(String code, List<String> orderedIds) {
-    final m = RegExp(r'RDR2-(\d+)-([A-Za-z0-9_\-=]+)').firstMatch(code.trim());
-    if (m == null) throw const FormatException('Código inválido.');
-    final n = int.parse(m.group(1)!);
-    if (n != orderedIds.length) {
-      throw const FormatException('Esse código é de outra versão do roteiro.');
-    }
-    final Uint8List bytes;
-    try {
-      bytes = base64Url.decode(m.group(2)!);
-    } on FormatException {
-      throw const FormatException('Código inválido.');
-    }
-    if (bytes.length * 8 < n) throw const FormatException('Código incompleto.');
-    final ids = <String>{
-      for (var i = 0; i < n; i++)
-        if (bytes[i >> 3] & (1 << (i & 7)) != 0) orderedIds[i],
-    };
+    final ids = decodeBackup(code, orderedIds);
     _done
       ..clear()
       ..addAll(ids);
