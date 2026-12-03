@@ -299,7 +299,9 @@
         {
          "id": "Wt0XCJz08K0"
         }
-       ]
+       ],
+       "lat": 43.2232,
+       "lng": 35.3602
       },
       {
        "id": "ch2-s1-14",
@@ -1797,7 +1799,9 @@
         {
          "search": "rdr2 Warped Tree point of interest"
         }
-       ]
+       ],
+       "lat": 55.6497,
+       "lng": 57.0424
       },
       {
        "id": "ch2-poi-02",
@@ -1811,7 +1815,9 @@
         {
          "search": "rdr2 Register Rock point of interest"
         }
-       ]
+       ],
+       "lat": 58.5143,
+       "lng": 49.8509
       },
       {
        "id": "ch2-poi-03",
@@ -1825,7 +1831,9 @@
         {
          "search": "rdr2 Oil Derrick point of interest"
         }
-       ]
+       ],
+       "lat": 51.1246,
+       "lng": 40.5114
       },
       {
        "id": "ch2-poi-04",
@@ -1839,7 +1847,9 @@
         {
          "search": "rdr2 Brush Fire point of interest"
         }
-       ]
+       ],
+       "lat": 53.1459,
+       "lng": 21.6444
       },
       {
        "id": "ch2-poi-05",
@@ -1853,7 +1863,9 @@
         {
          "search": "rdr2 Barrel Rider point of interest"
         }
-       ]
+       ],
+       "lat": 74.0484,
+       "lng": 45.8075
       },
       {
        "id": "ch2-poi-06",
@@ -1867,7 +1879,9 @@
         {
          "search": "rdr2 Meditating Monk point of interest"
         }
-       ]
+       ],
+       "lat": 72.1381,
+       "lng": 59.436
       },
       {
        "id": "ch2-poi-07",
@@ -1881,7 +1895,9 @@
         {
          "search": "rdr2 Face in Cliff point of interest"
         }
-       ]
+       ],
+       "lat": 69.594,
+       "lng": 66.6698
       },
       {
        "id": "ch2-poi-08",
@@ -1895,7 +1911,9 @@
         {
          "search": "rdr2 Strange Statues point of interest"
         }
-       ]
+       ],
+       "lat": 75.0433,
+       "lng": 53.3002
       },
       {
        "id": "ch2-poi-09",
@@ -1909,7 +1927,9 @@
         {
          "search": "rdr2 Mysterious Hill Home point of interest"
         }
-       ]
+       ],
+       "lat": 74.2858,
+       "lng": 51.6687
       },
       {
        "id": "ch2-poi-10",
@@ -1923,7 +1943,9 @@
         {
          "search": "rdr2 Mammoth point of interest"
         }
-       ]
+       ],
+       "lat": 76.938,
+       "lng": -20.7587
       },
       {
        "id": "ch2-poi-11",
@@ -1937,7 +1959,9 @@
         {
          "search": "rdr2 Frozen Settler point of interest"
         }
-       ]
+       ],
+       "lat": 70.1054,
+       "lng": -17.9022
       },
       {
        "id": "ch2-poi-12",
@@ -1951,7 +1975,9 @@
         {
          "search": "rdr2 Defaced Grave point of interest"
         }
-       ]
+       ],
+       "lat": 73.1612,
+       "lng": 0.3419
       },
       {
        "id": "ch2-poi-13",
@@ -1965,7 +1991,9 @@
         {
          "search": "rdr2 Strange Statues (Painting) point of interest"
         }
-       ]
+       ],
+       "lat": 72.4053,
+       "lng": 24.9541
       }
      ]
     }
@@ -3790,7 +3818,9 @@
         {
          "search": "rdr2 Abandoned Church point of interest"
         }
-       ]
+       ],
+       "lat": 5.8496,
+       "lng": 76.3351
       },
       {
        "id": "ch3-poi-02",
@@ -3804,7 +3834,9 @@
         {
          "search": "rdr2 Bolger Glade point of interest"
         }
-       ]
+       ],
+       "lat": 6.2552,
+       "lng": 73.7869
       },
       {
        "id": "ch3-poi-03",
@@ -3818,7 +3850,9 @@
         {
          "search": "rdr2 Braithwaites' Secret point of interest"
         }
-       ]
+       ],
+       "lat": 2.5583,
+       "lng": 56.1422
       },
       {
        "id": "ch3-poi-04",
@@ -3832,7 +3866,9 @@
         {
          "search": "rdr2 Pleasance point of interest"
         }
-       ]
+       ],
+       "lat": 43.1115,
+       "lng": 81.4966
       }
      ]
     }
@@ -5154,7 +5190,9 @@
         {
          "search": "rdr2 Tiny Church point of interest"
         }
-       ]
+       ],
+       "lat": 35.9113,
+       "lng": 100.4597
       },
       {
        "id": "ch4-poi-02",
@@ -5168,7 +5206,9 @@
         {
          "search": "rdr2 Grays' Secret point of interest"
         }
-       ]
+       ],
+       "lat": 19.9682,
+       "lng": 81.6531
       },
       {
        "id": "ch4-poi-03",
@@ -5182,7 +5222,9 @@
         {
          "search": "rdr2 Withered Arm point of interest"
         }
-       ]
+       ],
+       "lat": 10.0493,
+       "lng": 88.8512
       },
       {
        "id": "ch4-poi-04",
@@ -5196,7 +5238,9 @@
         {
          "search": "rdr2 Phonograph point of interest"
         }
-       ]
+       ],
+       "lat": 45.0905,
+       "lng": 97.5085
       }
      ]
     }
@@ -6497,7 +6541,9 @@
         {
          "search": "rdr2 Meteorite point of interest"
         }
-       ]
+       ],
+       "lat": 76.2333,
+       "lng": 96.6866
       },
       {
        "id": "ch6-poi-02",
@@ -6511,7 +6557,9 @@
         {
          "search": "rdr2 Abandoned Trading Post point of interest"
         }
-       ]
+       ],
+       "lat": 76.3331,
+       "lng": 101.3489
       },
       {
        "id": "ch6-poi-03",
@@ -6525,7 +6573,9 @@
         {
          "search": "rdr2 Fossilized Man point of interest"
         }
-       ]
+       ],
+       "lat": 75.0005,
+       "lng": 92.7327
       },
       {
        "id": "ch6-poi-04",
@@ -6539,7 +6589,9 @@
         {
          "search": "rdr2 Meteor House point of interest"
         }
-       ]
+       ],
+       "lat": 75.6268,
+       "lng": 102.1577
       },
       {
        "id": "ch6-poi-05",
@@ -6553,7 +6605,9 @@
         {
          "search": "rdr2 Old Tomb point of interest"
         }
-       ]
+       ],
+       "lat": 73.2045,
+       "lng": 99.7202
       },
       {
        "id": "ch6-poi-06",
@@ -6567,7 +6621,9 @@
         {
          "search": "rdr2 Old World Scripts point of interest"
         }
-       ]
+       ],
+       "lat": 71.0545,
+       "lng": 123.9835
       },
       {
        "id": "ch6-poi-07",
@@ -6581,7 +6637,9 @@
         {
          "search": "rdr2 Trail Trees (I) point of interest"
         }
-       ]
+       ],
+       "lat": 67.0431,
+       "lng": 92.2021
       },
       {
        "id": "ch6-poi-08",
@@ -6595,7 +6653,9 @@
         {
          "search": "rdr2 Trail Trees (II) point of interest"
         }
-       ]
+       ],
+       "lat": 67.6523,
+       "lng": 92.7953
       },
       {
        "id": "ch6-poi-09",
@@ -6609,7 +6669,9 @@
         {
          "search": "rdr2 Trail Trees (III) point of interest"
         }
-       ]
+       ],
+       "lat": 67.8437,
+       "lng": 94.3114
       },
       {
        "id": "ch6-poi-10",
@@ -6623,7 +6685,9 @@
         {
          "search": "rdr2 Trail Trees (IV) point of interest"
         }
-       ]
+       ],
+       "lat": 68.6178,
+       "lng": 95.3661
       },
       {
        "id": "ch6-poi-11",
@@ -6637,7 +6701,9 @@
         {
          "search": "rdr2 Manmade Mutant point of interest"
         }
-       ]
+       ],
+       "lat": 60.1221,
+       "lng": 111.3141
       },
       {
        "id": "ch6-poi-12",
@@ -6651,7 +6717,25 @@
         {
          "search": "rdr2 Serpent Mound point of interest"
         }
-       ]
+       ],
+       "lat": 58.6373,
+       "lng": 108.8429
+      },
+      {
+       "id": "ch6-poi-13",
+       "activity": "Point of Interest",
+       "name": "Coal Mine Writing",
+       "location": "Roanoke Ridge, New Hanover",
+       "icon": "",
+       "notes": "Ponto de interesse (mapa da IGN). Ao encontrar, inspecione para o desenho ir para o diário e o mapa.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Coal Mine Writing point of interest"
+        }
+       ],
+       "lat": 70.7552,
+       "lng": 110.1021
       }
      ]
     }
@@ -7742,7 +7826,9 @@
         {
          "search": "rdr2 Hermit Woman point of interest"
         }
-       ]
+       ],
+       "lat": 68.1838,
+       "lng": -44.6375
       },
       {
        "id": "ep-poi-02",
@@ -7756,7 +7842,9 @@
         {
          "search": "rdr2 Crashed Airship point of interest"
         }
-       ]
+       ],
+       "lat": 63.1891,
+       "lng": -45.1099
       },
       {
        "id": "ep-poi-03",
@@ -7784,7 +7872,9 @@
         {
          "search": "rdr2 Obelisk point of interest"
         }
-       ]
+       ],
+       "lat": 48.7345,
+       "lng": -56.3928
       },
       {
        "id": "ep-poi-05",
@@ -7798,7 +7888,9 @@
         {
          "search": "rdr2 Native Burial point of interest"
         }
-       ]
+       ],
+       "lat": 49.5466,
+       "lng": -46.1975
       },
       {
        "id": "ep-poi-06",
@@ -7812,7 +7904,9 @@
         {
          "search": "rdr2 Giant Remains point of interest"
         }
-       ]
+       ],
+       "lat": 50.6286,
+       "lng": -25.3201
       },
       {
        "id": "ep-poi-07",
@@ -7826,7 +7920,9 @@
         {
          "search": "rdr2 Pagan Ritual point of interest"
         }
-       ]
+       ],
+       "lat": 46.4681,
+       "lng": -55.1733
       },
       {
        "id": "ep-poi-08",
@@ -7840,7 +7936,9 @@
         {
          "search": "rdr2 Faces in Trees point of interest"
         }
-       ]
+       ],
+       "lat": 43.2292,
+       "lng": -49.01
       },
       {
        "id": "ep-poi-09",
@@ -7854,7 +7952,9 @@
         {
          "search": "rdr2 Whale Bones point of interest"
         }
-       ]
+       ],
+       "lat": 42.6302,
+       "lng": -51.919
       },
       {
        "id": "ep-poi-10",
@@ -7868,7 +7968,9 @@
         {
          "search": "rdr2 Circus Wagons point of interest"
         }
-       ]
+       ],
+       "lat": 12.3694,
+       "lng": -21.738
       },
       {
        "id": "ep-poi-11",
@@ -7882,7 +7984,9 @@
         {
          "search": "rdr2 Wickiup point of interest"
         }
-       ]
+       ],
+       "lat": 15.9009,
+       "lng": -49.132
       },
       {
        "id": "ep-poi-12",
@@ -7896,7 +8000,9 @@
         {
          "search": "rdr2 Donkey Lady point of interest"
         }
-       ]
+       ],
+       "lat": -26.1024,
+       "lng": -82.1681
       },
       {
        "id": "ep-poi-13",
@@ -7910,7 +8016,9 @@
         {
          "search": "rdr2 Flying Machine point of interest"
         }
-       ]
+       ],
+       "lat": -16.0153,
+       "lng": -97.5751
       },
       {
        "id": "ep-poi-14",
@@ -7924,7 +8032,9 @@
         {
          "search": "rdr2 Jesuit Missionary point of interest"
         }
-       ]
+       ],
+       "lat": -38.3847,
+       "lng": -155.3906
       },
       {
        "id": "ep-poi-15",
@@ -7938,7 +8048,137 @@
         {
          "search": "rdr2 Sperm Whale Bones point of interest"
         }
-       ]
+       ],
+       "lat": -37.0539,
+       "lng": -107.1987
+      },
+      {
+       "id": "ep-poi-16",
+       "activity": "Point of Interest",
+       "name": "Devil's Cave",
+       "location": "Big Valley, West Elizabeth",
+       "icon": "",
+       "notes": "Ponto de interesse (mapa da IGN). Ao encontrar, inspecione para o desenho ir para o diário e o mapa. É a caverna do homem que diz ser o Diabo. O diálogo muda se você voltar alguns dias depois.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Devil's Cave point of interest"
+        }
+       ],
+       "lat": 62.4273,
+       "lng": -48.1531
+      },
+      {
+       "id": "ep-poi-17",
+       "activity": "Point of Interest",
+       "name": "Painting in Cabin",
+       "location": "Bayall Edge, Bayou Nwa, Lemoyne",
+       "icon": "",
+       "notes": "Ponto de interesse (mapa da IGN). Ao encontrar, inspecione para o desenho ir para o diário e o mapa. A pintura da cabana vai sendo completada a cada visita. Só o John consegue concluir.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Painting in Cabin point of interest"
+        }
+       ],
+       "lat": 29.1881,
+       "lng": 79.7216
+      },
+      {
+       "id": "ep-poi-18",
+       "activity": "Point of Interest",
+       "name": "Mysterious Aztec Writing #1",
+       "location": "Blackwater, Great Plains, West Elizabeth",
+       "icon": "",
+       "notes": "Ponto de interesse (mapa da IGN). Ao encontrar, inspecione para o desenho ir para o diário e o mapa. Uma das 6 escritas misteriosas espalhadas por Blackwater.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Mysterious Aztec Writing #1 point of interest"
+        }
+       ],
+       "lat": 23.7121,
+       "lng": 8.4371
+      },
+      {
+       "id": "ep-poi-19",
+       "activity": "Point of Interest",
+       "name": "Mysterious Aztec Writing #2",
+       "location": "Blackwater, Great Plains, West Elizabeth",
+       "icon": "",
+       "notes": "Ponto de interesse (mapa da IGN). Ao encontrar, inspecione para o desenho ir para o diário e o mapa. Uma das 6 escritas misteriosas espalhadas por Blackwater.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Mysterious Aztec Writing #2 point of interest"
+        }
+       ],
+       "lat": 22.1893,
+       "lng": 7.2242
+      },
+      {
+       "id": "ep-poi-20",
+       "activity": "Point of Interest",
+       "name": "Mysterious Aztec Writing #3",
+       "location": "Blackwater, Great Plains, West Elizabeth",
+       "icon": "",
+       "notes": "Ponto de interesse (mapa da IGN). Ao encontrar, inspecione para o desenho ir para o diário e o mapa. Uma das 6 escritas misteriosas espalhadas por Blackwater.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Mysterious Aztec Writing #3 point of interest"
+        }
+       ],
+       "lat": 21.3374,
+       "lng": 5.8001
+      },
+      {
+       "id": "ep-poi-21",
+       "activity": "Point of Interest",
+       "name": "Mysterious Aztec Writing #4",
+       "location": "Blackwater, Great Plains, West Elizabeth",
+       "icon": "",
+       "notes": "Ponto de interesse (mapa da IGN). Ao encontrar, inspecione para o desenho ir para o diário e o mapa. Uma das 6 escritas misteriosas espalhadas por Blackwater.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Mysterious Aztec Writing #4 point of interest"
+        }
+       ],
+       "lat": 21.0148,
+       "lng": 6.8068
+      },
+      {
+       "id": "ep-poi-22",
+       "activity": "Point of Interest",
+       "name": "Mysterious Aztec Writing #5",
+       "location": "Blackwater, Great Plains, West Elizabeth",
+       "icon": "",
+       "notes": "Ponto de interesse (mapa da IGN). Ao encontrar, inspecione para o desenho ir para o diário e o mapa. Uma das 6 escritas misteriosas espalhadas por Blackwater.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Mysterious Aztec Writing #5 point of interest"
+        }
+       ],
+       "lat": 20.0701,
+       "lng": 7.148
+      },
+      {
+       "id": "ep-poi-23",
+       "activity": "Point of Interest",
+       "name": "Mysterious Aztec Writing #6",
+       "location": "Blackwater, Great Plains, West Elizabeth",
+       "icon": "",
+       "notes": "Ponto de interesse (mapa da IGN). Ao encontrar, inspecione para o desenho ir para o diário e o mapa. Uma das 6 escritas misteriosas espalhadas por Blackwater.",
+       "optional": true,
+       "videos": [
+        {
+         "search": "rdr2 Mysterious Aztec Writing #6 point of interest"
+        }
+       ],
+       "lat": 19.7124,
+       "lng": 5.3023
       }
      ]
     }

@@ -11,6 +11,16 @@ import 'dart:io' show gzip;
 /// Ainda é aceito na importação para as versões com 489 e 537 tarefas.
 const _v2Prefix = 'RDR2v2-';
 
+/// Tarefas que entraram depois que o formato antigo deixou de ser gerado.
+/// Não existiam em nenhum código `RDR2-<n>-…`, então saem da ordem usada
+/// para decodificá-los.
+const _addedAfterV1 = {
+  // pontos de interesse que vieram com o mapa interativo
+  'ch6-poi-13',
+  'ep-poi-16', 'ep-poi-17', 'ep-poi-18', 'ep-poi-19',
+  'ep-poi-20', 'ep-poi-21', 'ep-poi-22', 'ep-poi-23',
+};
+
 String encodeBackup(Iterable<String> doneIds) {
   final ids = doneIds.toList()..sort();
   final packed = gzip.encode(utf8.encode(ids.join(',')));
@@ -42,10 +52,11 @@ Set<String> decodeBackup(String code, List<String> orderedIds) {
 
   // Ordens das versões antigas: antes dos pedidos do acampamento (537
   // tarefas) e antes dos pontos de interesse (489 tarefas).
+  final legacy = [for (final id in orderedIds) if (!_addedAfterV1.contains(id)) id];
   final candidates = [
-    orderedIds,
-    [for (final id in orderedIds) if (!id.contains('-req-')) id],
-    [for (final id in orderedIds) if (!id.contains('-req-') && !id.contains('-poi-')) id],
+    legacy,
+    [for (final id in legacy) if (!id.contains('-req-')) id],
+    [for (final id in legacy) if (!id.contains('-req-') && !id.contains('-poi-')) id],
   ];
   List<String>? order;
   for (final c in candidates) {

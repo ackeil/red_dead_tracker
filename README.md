@@ -7,7 +7,7 @@ as planilhas **"The Schedule"** do guia
 
 - **489 tarefas** em 34 planilhas: Capítulos 1 a 6 e Epílogo, na ordem do guia.
 - **424 links de vídeo** (YouTube) abrem direto no app do YouTube. Um deles já começa no minuto certo (9:18).
-- **48 pontos de interesse** da [lista da IGN](https://www.ign.com/wikis/red-dead-redemption-2/Points_of_Interest),
+- **57 pontos de interesse** da [lista da IGN](https://www.ign.com/wikis/red-dead-redemption-2/Points_of_Interest),
   numa aba **Pontos de interesse** no fim de cada capítulo, conforme a região do acampamento:
 
   | Capítulo | Acampamento | Regiões dos pontos de interesse |
@@ -17,13 +17,22 @@ as planilhas **"The Schedule"** do guia
   | 3 | Clemens Point (Scarlett Meadows) | Scarlett Meadows (4) |
   | 4 | Shady Belle (Bayou Nwa) | Bayou Nwa, Bluewater Marsh (4) |
   | 5 | Guarma | nenhum |
-  | 6 | Beaver Hollow (Roanoke Ridge) | Roanoke Ridge (12) |
-  | Epílogo | Pronghorn Ranch / Beecher's Hope (West Elizabeth) | Big Valley, Tall Trees, New Austin (15) |
+  | 6 | Beaver Hollow (Roanoke Ridge) | Roanoke Ridge (13) |
+  | Epílogo | Pronghorn Ranch / Beecher's Hope (West Elizabeth) | Big Valley, Tall Trees, New Austin, Bayou Nwa e Blackwater (23) |
 
-  A IGN lista 49 pontos. O "Trading Post" já aparece no roteiro (Cap. 2, Parte I) e é o
-  único ponto de interesse que conta para os 100%. Por isso todos os pontos desta aba ficam
-  marcados como *Não conta p/ 100%*. A IGN só dá o nome, então cada ponto tem um botão
+  A lista da IGN tem 49 pontos, e o mapa interativo dela traz mais 9 (Coal Mine Writing,
+  Devil's Cave, Painting in Cabin e as 6 escritas misteriosas de Blackwater), que entraram
+  no fim das abas do Cap. 6 e do Epílogo. O "Trading Post" já aparece no roteiro (Cap. 2,
+  Parte I) e é o único ponto de interesse que conta para os 100%. Por isso todos os pontos
+  das abas ficam marcados como *Não conta p/ 100%*. Cada ponto tem um botão
   **Buscar vídeo**, que abre a busca no YouTube.
+- **Mapa interativo** (aba **Mapa**, na barra de baixo): o mapa do jogo com um pino para
+  cada ponto de interesse (e o Trading Post do roteiro). Tocar no pino abre o card da
+  tarefa, e marcar ali é o mesmo que marcar na lista. Dá para filtrar por capítulo e
+  esconder os concluídos. Os tiles são os mesmos do
+  [mapa da IGN](https://www.ign.com/maps/red-dead-redemption-2/world?filter=32), hospedados
+  pela MapGenie, e precisam de internet; o que já foi visto fica em cache no celular. As
+  coordenadas vêm do mesmo mapa. Só o "Hidden Tunnel" não está nele e fica apenas na lista.
 - **22 pedidos do acampamento** (*item requests* dos companheiros), segundo o
   [guia da Game Rant](https://gamerant.com/red-dead-redemption-2-companion-item-request-guide/),
   numa aba **Pedidos do acampamento** no capítulo em que cada pedido começa a aparecer:
@@ -98,7 +107,7 @@ assets/data/animals.json    ← animais da IGN por região e capítulo
 lib/models.dart             ← Guide / Chapter / Section / Task / Video
 lib/progress_store.dart     ← progresso local
 lib/backup.dart             ← códigos de backup (formato novo e antigos)
-lib/screens/                ← início, capítulo, busca
+lib/screens/                ← início (Lista/Mapa), capítulo, mapa, busca
 lib/widgets/                ← card da tarefa, menu, componentes
 ```
 

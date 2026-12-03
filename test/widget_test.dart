@@ -18,20 +18,27 @@ String legacyCode(List<String> order, Set<String> done) {
   return 'RDR2-${order.length}-${base64Url.encode(bytes)}';
 }
 
+/// Pontos de interesse que entraram junto com o mapa.
+const _newMapPois = {
+  'ch6-poi-13',
+  'ep-poi-16', 'ep-poi-17', 'ep-poi-18', 'ep-poi-19',
+  'ep-poi-20', 'ep-poi-21', 'ep-poi-22', 'ep-poi-23',
+};
+
 void main() {
   test('o roteiro carrega todas as tarefas com IDs únicos', () {
     final json = jsonDecode(File('assets/data/schedule.json').readAsStringSync())
         as Map<String, dynamic>;
     final guide = Guide.fromJson(json);
     expect(guide.chapters.length, 7);
-    // 489 tarefas do roteiro + 48 pontos de interesse + 22 pedidos do acampamento
-    expect(guide.allTasks.length, 559);
-    expect(guide.orderedIds.toSet().length, 559);
+    // 489 tarefas do roteiro + 57 pontos de interesse + 22 pedidos do acampamento
+    expect(guide.allTasks.length, 568);
+    expect(guide.orderedIds.toSet().length, 568);
     expect(guide.allTasks.where((t) => t.id.contains('-req-')).length, 22);
     expect(guide.allTasks.where((t) => t.activity == 'Item Request').length, 22);
     // (o "Trading post" do roteiro também é um Point of Interest, por isso
     // contamos só as abas de pontos de interesse)
-    expect(guide.allTasks.where((t) => t.id.contains('-poi-')).length, 48);
+    expect(guide.allTasks.where((t) => t.id.contains('-poi-')).length, 57);
     expect(guide.allTasks.first.chapter.title, 'Capítulo 1');
   });
 
@@ -51,6 +58,20 @@ void main() {
     expect(animals.forChapter('ch2').where((s) => s.legendary), isNotEmpty);
   });
 
+  test('pontos do mapa têm coordenadas', () {
+    final guide = loadGuide();
+    final onMap = guide.allTasks.where((t) => t.hasCoords).toList();
+    // 56 pontos das abas (todos menos o Hidden Tunnel) + o Trading post do roteiro
+    expect(onMap.length, 57);
+    expect(onMap.where((t) => !t.id.contains('-poi-')).map((t) => t.id), ['ch2-s1-13']);
+    final noCoords = guide.allTasks.where((t) => t.id.contains('-poi-') && !t.hasCoords);
+    expect(noCoords.map((t) => t.name), ['Hidden Tunnel']);
+    for (final t in onMap) {
+      expect(t.lat!, inInclusiveRange(-60, 84), reason: t.name);
+      expect(t.lng!, inInclusiveRange(-170, 140), reason: t.name);
+    }
+  });
+
   test('backup novo ida e volta, e códigos antigos continuam valendo', () {
     final ids = loadGuide().orderedIds;
     final done = {ids[0], ids[100], ids[300], ids.last};
@@ -59,8 +80,12 @@ void main() {
     final code = encodeBackup(done);
     expect(decodeBackup('${code.substring(0, 10)}\n${code.substring(10)}', ids), done);
 
+    // os 9 pontos que vieram com o mapa não existiam nos códigos antigos
+    final v559 = [for (final id in ids) if (!_newMapPois.contains(id)) id];
+    expect(v559.length, 559);
+
     // versão com 537 tarefas (antes dos pedidos do acampamento)
-    final v537 = [for (final id in ids) if (!id.contains('-req-')) id];
+    final v537 = [for (final id in v559) if (!id.contains('-req-')) id];
     final old = {v537[5], v537[400], v537.last};
     expect(decodeBackup(legacyCode(v537, old), ids), old);
 

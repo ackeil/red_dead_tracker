@@ -4,7 +4,7 @@ import 'animals.dart';
 import 'app_scope.dart';
 import 'models.dart';
 import 'progress_store.dart';
-import 'screens/home_screen.dart';
+import 'screens/root_screen.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -36,7 +36,7 @@ class Rdr2App extends StatelessWidget {
         title: 'RDR2 100%',
         debugShowCheckedModeBanner: false,
         theme: _buildTheme(),
-        home: const HomeScreen(),
+        home: const RootScreen(),
       ),
     );
   }

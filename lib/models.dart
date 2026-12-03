@@ -64,6 +64,8 @@ class Task {
     required this.notes,
     required this.optional,
     required this.videos,
+    this.lat,
+    this.lng,
   });
 
   factory Task.fromJson(Map<String, dynamic> j) => Task(
@@ -78,6 +80,8 @@ class Task {
             .cast<Map<String, dynamic>>()
             .map(Video.fromJson)
             .toList(),
+        lat: (j['lat'] as num?)?.toDouble(),
+        lng: (j['lng'] as num?)?.toDouble(),
       );
 
   final String id;
@@ -96,6 +100,12 @@ class Task {
   /// Itens marcados como "Non 100%" no guia (úteis, mas não contam para o 100%).
   final bool optional;
   final List<Video> videos;
+
+  /// Posição no mapa interativo (mesmo sistema de coordenadas dos tiles da
+  /// MapGenie, usados pela IGN). Só os pontos de interesse têm.
+  final double? lat;
+  final double? lng;
+  bool get hasCoords => lat != null && lng != null;
 
   late final Section section;
   Chapter get chapter => section.chapter;
